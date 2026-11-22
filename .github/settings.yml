@@ -1,0 +1,15 @@
+# Repository configuration, managed by the Settings app
+# (https://github.com/repository-settings/app). The shared defaults come from
+# regulad/.github; this file sets only what is this repository's own.
+_extends: .github
+
+repository:
+  name: regulad
+  description: >-
+    GitHub profile README for regulad, with GitHub stats, top languages and
+    WakaTime cards
+  homepage: ""
+  private: false
+  # Topics: comma-and-space separated string, NOT a YAML list.
+  topics: profile, profile-readme, readme
+  default_branch: main
