@@ -4,11 +4,11 @@
 
 ## Visit my website
 
-<a href="https://regulad.net">
+<a href="https://regulad.net/?utm_source=github">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://regulad.net/_github?mode=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://regulad.net/_github?mode=light">
-    <img alt="regulad.net, turning through a nether portal into its classic counterpart" src="https://regulad.net/_github" width="696">
+    <img alt="regulad.net, turning through a nether portal into its classic counterpart" src="https://regulad.net/_github" width="696" height="411">
   </picture>
 </a>
 
