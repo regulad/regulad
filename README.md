@@ -8,7 +8,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://regulad.net/_github?mode=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://regulad.net/_github?mode=light">
-    <img alt="regulad.net, turning through a nether portal into its classic counterpart" src="https://regulad.net/_github" width="696" height="411">
+    <img alt="regulad.net" src="https://regulad.net/_github" width="600" height="315">
   </picture>
 </a>
 
